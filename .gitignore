@@ -1,0 +1,19 @@
+# Maven output
+/target/
+/Maven Dependencies/
+log/
+test-output
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+*.iml
+*.log
